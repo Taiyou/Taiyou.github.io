@@ -14,13 +14,14 @@ toc: true
 
 ## Preprint
 
+- Chen, J. & Hamada, H.T. Language Models Monitor but Avoid Epistemic Uncertainty Mediated by Instruction. [[Preprint](https://arxiv.org/abs/2612.18362)] [[Codes](https://github.com/JianningChen22/LLM_exploration_uncertainty)]
 - Hamada, H.T., Takagi, S. SCIENCE IN THE LOOP: FROM RESEARCH AUTOMATION TO SYSTEM-LEVEL OPTIMIZATION. [[Preprint]](https://doi.org/10.5281/zenodo.21211892)
-- Hamada, H.T., Ippei Fujisawa, Genji Kawakita, Yuki Yamada, Measuring How LLMs Internalize Human Psychological Concepts: A preliminary analysis. [[Preprint](https://doi.org/10.48550/arXiv.2506.23055)]
+- Hamada, H.T., Ippei Fujisawa, Genji Kawakita, Yuki Yamada, Measuring How LLMs Internalize Human Psychological Dimensions. [[Preprint](https://doi.org/10.48550/arXiv.2506.23055)]
+- Nemoto, K., Kudo, S., Ueda, K., Shirosaki, S. Nomura, A., Weidener, L., Hamada, H.T. The dawn of Decentralized Science (DeSci) in Japan: Values and principles. [[Preprint](https://doi.org/10.31222/osf.io/yxj53_v1)]
 
 ### Under review
-- Nemoto, K., Kudo, S., Ueda, K., Shirosaki, S. Nomura, A., Weidener, L., Hamada, H.T. The dawn of Decentralized Science (DeSci) in Japan: Values and principles. [[Preprint](https://doi.org/10.31222/osf.io/yxj53_v1)]
 - Nishida, S., Hamada, H.T., Niikawa, T., Miyahara, K., Neural correlates of phenomenological attitude toward perceptual experience. [[Preprint](https://doi.org/10.1101/2024.07.07.602347)]
-- Matsuyoshi, D. Hirao, T, Miyamae, M., Hamada, H.T., Yamada, M. Deciphering the Architecture of Eudaimonia: Sparse Modeling Reveals Distinct Psychological Profiles Across Facets of Flourishing. [[Preprint](https://osf.io/preprints/psyarxiv/7dmx8_v1)]
+- Matsuyoshi, D., Hirao, T, Miyamae, M., Hamada, H.T., Yamada, M. Deciphering the Architecture of Eudaimonia: Sparse Modeling Reveals Distinct Psychological Profiles Across Facets of Flourishing. [[Preprint](https://osf.io/preprints/psyarxiv/7dmx8_v1)]
 - Harada Y. & Hamada, H.T. Psychological Concept Neurons: Can Neural Control Bias Probing and Shift Generation in LLMs? [[Preprint](https://arxiv.org/abs/2604.11802)]
 
 ## 査読付き論文/Book Chapter
@@ -77,6 +78,7 @@ toc: true
 
 ## International Conferences
 
+- [Accepted] Lin, YC., Hoxha, X., Fujisawa, I., Hirao, T., Yamada, M., and Hamada, H.T. Inferring Eudaimonic Well-Being from the Latent Dynamics of Whole-Body Gait. Society for Affective Science 2027, San Diego, California, U.S., 2027.
 - Hamada, H.T. Alignment with psychological concept network.  Special Session “ Toward Safe Brain-Inspired AI”, ICONIP 2025, Okinawa, Japan, 2025 [[ウェブサイト](https://wba-initiative.org/25532/)]
 - Hamada, H.T. Optogenetic activation of dorsal raphe serotonin neurons induces a brain-wide activation of reward-related circuits. Society for Neuroscience 2023, Washington D.C., U.S., 2023. [[poster](https://www.dropbox.com/scl/fi/cep3s0f31cbo2llsh97g3/SfN2023_Hamada1027.pdf?rlkey=tygwr5jga1k0ro5uphb7l2iu5&dl=0)]
 - Hamada, H.T., Engineering meta-space of science: an exploration of science management models. DeSci.Berlin, Berlin, Germany, 2023. [[slide](https://www.dropbox.com/scl/fi/lmk784k2q8r737we6i3x1/desci.berlin2023.pdf?rlkey=dmum49771dionp28q68fee907&dl=0)]
@@ -102,7 +104,7 @@ toc: true
 
 - Yuto Harada and Hiro Taiyo Hamada.『大規模言語モデルにおける性格概念の表現位置と操作可能性』言語処理学会2026, 2026. [概要][[ウェブサイト](https://www.anlp.jp/proceedings/annual_meeting/2026/)]
 - Hiro Taiyo Hamada, Collective predictive coding for collective curiosity and exploration. Japan Association for Philosophy of Science, Oct, 2024. [[概要](https://phsc.jp/dat/20241011.pdf)] [[スライド](https://speakerdeck.com/hiroakihamada/collective-predictive-coding-hypothesis-for-collective-curiosity-and-exploration)]
-- Tsukada, H., Nakae,  K., Hata, J., Hiro Taiyo Hamada, et al.,  Connectome-based modeling based on marmoset MRI data focusing on excitatory-inhibitory connection balance. Neuro2024, Fukuoka, Japan, 2024. [[概要](https://confit.atlas.jp/guide/event/neuro2024/subject/4S03m-02/detail)]
+- Tsukada, H., Nakae,  K., Hata, J., Hamada, H.T. et al.,  Connectome-based modeling based on marmoset MRI data focusing on excitatory-inhibitory connection balance. Neuro2024, Fukuoka, Japan, 2024. [[概要](https://confit.atlas.jp/guide/event/neuro2024/subject/4S03m-02/detail)]
 - 寺田木香野, 平尾貴大, 井上昌彦, 磯村昇太, 濱田太陽, 萩原一平, 山田真希子. 『ポジティブな心理特性が歩行パターンに及ぼす影響 ―3ヶ月間のライフログ分析による研究―』 日本生理心理学会, 2024.
 - 濱田太陽. 『研究開発における新たな科学運営モデル』研究・イノベーション学会, 2023.
 - Nishida, S.,  Hamada H.T., Niikawa T., and Miyahara K. Neural mechanisms underlying phenomenological attitude toward conscious experience. Neuro2023, Sendai, Japan, 2023.
