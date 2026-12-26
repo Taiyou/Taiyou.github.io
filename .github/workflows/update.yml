@@ -31,6 +31,9 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Fetch researchmap data
+        id: researchmap
+        # 失敗しても note の更新は続け、最後のステップで失敗として知らせる
+        continue-on-error: true
         env:
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: python scripts/fetch_researchmap.py
@@ -51,3 +54,9 @@ jobs:
             git commit -m "chore: update researchmap data and note articles [skip ci]"
             git push
           fi
+
+      - name: Report researchmap failure
+        if: steps.researchmap.outcome == 'failure'
+        run: |
+          echo "::error::researchmap の取得に失敗しました。業績一覧は前回のデータのままです。"
+          exit 1
