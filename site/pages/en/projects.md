@@ -16,7 +16,7 @@ toc: true
 <h2 class="no-toc">What I can help with</h2>
 
 <div class="services">
-<div class="service"><h3>International events and symposia</h3><p>Directed Funding the Commons Tokyo (United Nations University, 304 participants), and organized DAO UTokyo (co-hosted with the Ethereum Foundation) and the DeSci Tokyo Conference (nearly 140 participants).</p></div>
+<div class="service"><h3>International events and symposia</h3><p>Directed Funding the Commons Tokyo (United Nations University, 304 participants), and organized DAO UTokyo (co-hosted with the Ethereum Foundation) and the DeSci Tokyo Conference (more than 150 participants).</p></div>
 <div class="service"><h3>Inviting speakers from Japan and abroad</h3><p>Speakers have included Audrey Tang, Glen Weyl, Aya Miyaguchi, Max Hodak (former Neuralink CEO), Tali Sharot, and Shinsuke Shimojo, leaders in technology, policy, and consciousness research.</p></div>
 <div class="service"><h3>Running research communities</h3><p>Running DeSci Tokyo since its launch in 2023. As the second lead of Consciousness Club Tokyo, ran 29 talks and grew registrations from 33 to over 2,000.</p></div>
 <div class="service"><h3>Video, podcast, and article production</h3><p>Interviewer for the DeSci Tokyo interview series (59 videos). The podcast metascientia was acknowledged in the book <i>Science of Science</i> (Morikita Publishing) and mentioned in a survey report commissioned by Japan’s Ministry of Education.</p></div>
@@ -40,7 +40,7 @@ toc: true
   - Co-hosted with the Ethereum Foundation, February 6–7, 2024, Fukutake Hall, the University of Tokyo, nearly 60 participants
   - Hamada was a member of the event planning team.
 - [DeSci Tokyo Conference (2023)](https://desci-tokyo.jp/descitokyo2023)
-  - Organized April 14–15, 2023, SmartNews Office 2F, nearly 140 participants
+  - Organized April 16, 2023 (pre-event on April 15), SmartNews Office 2F, more than 150 participants
   - Hamada served as lead for event planning and operations.
 - DeSci Tokyo (2023-02 ~) [[Website](https://desci-tokyo.jp/)]
 - [metascientia](https://x.com/meta_scientia) 2022-10 ~ 2024-05

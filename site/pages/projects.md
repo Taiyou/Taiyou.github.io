@@ -16,7 +16,7 @@ toc: true
 <h2 class="no-toc">お手伝いできること</h2>
 
 <div class="services">
-<div class="service"><h3>国際イベント・シンポジウムの企画運営</h3><p>Funding the Commons Tokyo（国連大学、参加304名）ではディレクターとして企画・運営を統括しました。DAO UTokyo（Ethereum Foundation 共催）や DeSci Tokyo Conference（参加140名弱）も手がけています。</p></div>
+<div class="service"><h3>国際イベント・シンポジウムの企画運営</h3><p>Funding the Commons Tokyo（国連大学、参加304名）ではディレクターとして企画・運営を統括しました。DAO UTokyo（Ethereum Foundation 共催）や DeSci Tokyo Conference（参加150名以上）も手がけています。</p></div>
 <div class="service"><h3>国内外の登壇者の招聘</h3><p>オードリー・タン氏、グレン・ワイル氏、宮口あや氏、Max Hodak 氏（元Neuralink CEO）、Tali Sharot 氏、下條信輔氏など、テクノロジー・政策・意識研究の第一線の方々を迎えてきました。</p></div>
 <div class="service"><h3>研究コミュニティの運営</h3><p>2023年の始動から DeSci Tokyo を運営しています。Consciousness Club Tokyo では2代目代表として29回のトークを運営し、登録者を33名から2,000名超に伸ばしました。</p></div>
 <div class="service"><h3>動画・ポッドキャスト・記事の企画制作</h3><p>DeSci Tokyo インタビューシリーズ（動画59本）で聞き手を務めています。ポッドキャスト metascientia は、書籍『サイエンス・オブ・サイエンス』の謝辞や文部科学省の調査報告書で取り上げられました。</p></div>
@@ -40,7 +40,7 @@ toc: true
   - 共催: Ethereum Foundation, 2024年2月6・7日, 開催場所: 東京大学福武ホール, 参加合計: 60名弱
   - 濱田は、イベント企画メンバーの一人として参加しました。
 - [DeSci Tokyo Conference (2023)](https://desci-tokyo.jp/descitokyo2023)
-  - 主催: 2023年4月14・15日, 開催場所: SmartNews Office2F, 参加合計: 140名弱
+  - 主催: 2023年4月16日（プレイベント: 4月15日）, 開催場所: SmartNews Office2F, 参加合計: 150名以上
   - 濱田は、イベント企画・運営代表として参加しました。
 - DeSci Tokyo (2023-02 ~) [[Website](https://desci-tokyo.jp/)]
 - [metascientia](https://x.com/meta_scientia) 2022-10 ~ 2024-05
