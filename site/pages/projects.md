@@ -9,7 +9,7 @@ toc: true
 <h2 id="record" class="in-toc">実績</h2>
 
 <div class="stats record">
-<div class="stat span-2"><p class="stat-name">開催イベント</p><p class="stat-num">42<small>回</small></p><p class="stat-label">カンファレンス・シンポジウム・ミートアップなど13件と、Consciousness Club Tokyo のトーク29回</p></div>
+<div class="stat span-2"><p class="stat-name">開催イベント総数</p><p class="stat-num">42<small>回</small></p><p class="stat-label">カンファレンス・シンポジウム・ミートアップなど13件と、Consciousness Club Tokyo のトーク29回</p></div>
 <div class="stat span-4"><p class="stat-name">サポートした対外組織</p><p class="stat-num">4<small>団体・企画</small></p><p class="stat-label">Nyx Foundation（サポーター）、第1回 Science of Science（スポンサー）、Code for Japan・DigDAO（助成実験への寄付）、北海道大学 CHAIN（クラウドファンディングの広報）</p></div>
 <div class="stat span-6"><p class="stat-name">パートナー組織</p><p class="stat-num">14<small>組織</small></p><p class="stat-label">Funding the Commons、Ethereum Foundation、Plurality Tokyo、Code for Japan、Fracton Ventures、QueeenB、アラヤ、Bio Protocol、Merito Network、PRANCE（慶應義塾大学）、DeSci Labs、Scisets、AthenaDAO、bitgrit</p></div>
 <div class="stat span-3"><p class="stat-name">クラウドファンディング</p><p class="stat-num">5<small>時間</small>43<small>分</small></p><p class="stat-label"><strong>同プラットフォーム史上最速</strong>で目標を達成（DeSci Tokyo 始動プロジェクト）</p></div>

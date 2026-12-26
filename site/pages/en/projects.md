@@ -9,7 +9,7 @@ toc: true
 <h2 id="record" class="in-toc">Track record</h2>
 
 <div class="stats record">
-<div class="stat span-2"><p class="stat-name">Events held</p><p class="stat-num">42</p><p class="stat-label">13 conferences, symposia, meetups and other events, plus 29 Consciousness Club Tokyo talks</p></div>
+<div class="stat span-2"><p class="stat-name">Total events held</p><p class="stat-num">42</p><p class="stat-label">13 conferences, symposia, meetups and other events, plus 29 Consciousness Club Tokyo talks</p></div>
 <div class="stat span-4"><p class="stat-name">Outside organizations and projects supported</p><p class="stat-num">4</p><p class="stat-label">Nyx Foundation (supporter), the 1st Science of Science conference in Japan (sponsor), Code for Japan and DigDAO (donation to a grants experiment), and CHAIN at Hokkaido University (crowdfunding outreach)</p></div>
 <div class="stat span-6"><p class="stat-name">Partner organizations</p><p class="stat-num">14</p><p class="stat-label">Funding the Commons, Ethereum Foundation, Plurality Tokyo, Code for Japan, Fracton Ventures, QueeenB, Araya, Bio Protocol, Merito Network, PRANCE (Keio University), DeSci Labs, Scisets, AthenaDAO, bitgrit</p></div>
 <div class="stat span-3"><p class="stat-name">Crowdfunding</p><p class="stat-num">5<small>h</small> 43<small>m</small></p><p class="stat-label">to reach the DeSci Tokyo crowdfunding goal, <strong>the fastest on the platform</strong></p></div>
