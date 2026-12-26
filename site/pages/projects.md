@@ -28,6 +28,7 @@ toc: true
 
 - DeSci Tokyo インタビューシリーズ (2026-11 ~ 2027-01) [[YouTube](https://www.youtube.com/@descitokyo)]
   - 神田元紀 教授（東京科学大学）、Brandon Possin 氏（[Merito Network](https://www.merito.network/about)）、鈴木健 博士（自然哲学者）に話を伺う動画シリーズ。本編6本、予告・ショート動画53本を順次公開。
+  - 動画: [[濱田太陽](https://www.youtube.com/watch?v=MGYjYOFlBqQ)] [[神田元紀 教授 前編](https://www.youtube.com/watch?v=MFUoskoEvgc)] [[神田元紀 教授 後編](https://www.youtube.com/watch?v=FvyRls2B1Wg)] [[Brandon Possin 氏](https://www.youtube.com/watch?v=XO7JcVdVwsY)] [[鈴木健 博士 前編](https://www.youtube.com/watch?v=DCXE1KDsabY)]
   - 濱田は、インタビュアー（聞き手）を務め、公開の運営を担当しています。
 - PRANCE国際シンポジウム「リバースアラインメント：多元的社会はAIを受容できるか」 (2026) [[慶應義塾 イベントページ](https://www.keio.ac.jp/ja/org/kgri/event/20260918-01/)]
   - 特別講演者に E. グレン・ワイル氏を迎え、オードリー・タン氏からのビデオメッセージも寄せられました。
@@ -103,11 +104,11 @@ DeSci Tokyo が制作するインタビュー動画シリーズです。研究�
 各回の内容は[メディアのページ](/media/)でも紹介しています。
 
 ### 各回のテーマと公開日
-- 2026年11月10日: 濱田太陽（DeSci Tokyo） — 日本の科学の危機と、市民が科学を支える DeSci（分散型科学）
-- 2026年11月17日: 神田元紀 教授（東京科学大学） 前編 — ロボットに実験を任せたら科学はどう変わる？ 研究の再現性、熟練者の暗黙知、ロボットクラウドバイオロジー構想
-- 2026年11月24日: 神田元紀 教授 後編 — 研究が自動化されたら社会はどう変わる？ 科学の民主化、希少疾患の治療法探し、「研究の自動化は世直し」
-- 2026年12月7日: Brandon Possin 氏（[Merito Network](https://www.merito.network/about)） — 研究資金を暗号資産で届けるコスト、日本で DeSci を進めるうえでの壁（英語・日本語字幕）
-- 2026年12月21日: 鈴木健 博士（自然哲学者） 前編 — AIの時代に、人間はどう生きる？ AIと言語の獲得、AGI、自律という幻想
+- 2026年11月10日: 濱田太陽（DeSci Tokyo） — 日本の科学の危機と、市民が科学を支える DeSci（分散型科学） [[動画を見る](https://www.youtube.com/watch?v=MGYjYOFlBqQ)]
+- 2026年11月17日: 神田元紀 教授（東京科学大学） 前編 — ロボットに実験を任せたら科学はどう変わる？ 研究の再現性、熟練者の暗黙知、ロボットクラウドバイオロジー構想 [[動画を見る](https://www.youtube.com/watch?v=MFUoskoEvgc)]
+- 2026年11月24日: 神田元紀 教授 後編 — 研究が自動化されたら社会はどう変わる？ 科学の民主化、希少疾患の治療法探し、「研究の自動化は世直し」 [[動画を見る](https://www.youtube.com/watch?v=FvyRls2B1Wg)]
+- 2026年12月7日: Brandon Possin 氏（[Merito Network](https://www.merito.network/about)） — 研究資金を暗号資産で届けるコスト、日本で DeSci を進めるうえでの壁（英語・日本語字幕） [[動画を見る](https://www.youtube.com/watch?v=XO7JcVdVwsY)]
+- 2026年12月21日: 鈴木健 博士（自然哲学者） 前編 — AIの時代に、人間はどう生きる？ AIと言語の獲得、AGI、自律という幻想 [[動画を見る](https://www.youtube.com/watch?v=DCXE1KDsabY)]
 - 2026年12月29日（公開予定）: 鈴木健 博士 後編 — デジタル民主主義、SNS型詐欺広告、AIの原則の多元性
 
 ショート動画は、各回の公開にあわせて2027年1月中旬まで順次公開します。
