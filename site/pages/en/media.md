@@ -4,7 +4,77 @@ description: Talks, interviews, books, videos, and podcasts featuring Hiro Taiyo
 label: Media & Events
 heading: Media and events
 lead: Talks, interviews, writing, videos, and podcasts. Most of the linked materials are in Japanese.
+toc: true
 ---
+## DeSci Tokyo interview series
+
+A video series on research automation, how research funding reaches scientists, and science and society in the age of AI. DeSci Tokyo produces the series and Hamada is the interviewer. Episodes have been released on YouTube since November 2026, mostly in Japanese. [[YouTube](https://www.youtube.com/@descitokyo)] [[About the project](/en/projects/)]
+
+### Ken Suzuki, Ph.D. (natural philosopher, founder of SmartNews)
+@youtube DCXE1KDsabY Part 1: How concentrated computing power puts research at risk (in Japanese)
+
+What happens to science when the computing power needed for AI research gathers in the hands of big capital? Part 1 considers how people should live in the age of AI, through language acquisition in AI, AGI, and “the illusion of autonomy”.
+
+Part 2 is scheduled for December 29, 2026. It covers digital democracy, scam ads on social media, and plurality in AI principles.
+
+- Related talk: [Open problems toward a smooth society](https://www.youtube.com/watch?v=eHKE1rTPfPk) (Funding the Commons Tokyo 2024, in English)
+
+### Professor Genki Kanda (Institute of Science Tokyo)
+@youtube MFUoskoEvgc Part 1: When 10,000 robots do the research (in Japanese)
+@youtube FvyRls2B1Wg Part 2: Automating and democratizing science with AI and robots (in Japanese)
+
+Professor Kanda automates life science experiments with the laboratory robot Maholo. The two parts cover his work in the lab and the society it could lead to.
+
+- Part 1: reproducibility and honest mistakes, the tacit knowledge of skilled experimenters, leaving iPS cell culture to a robot, and “robotic crowd biology”, in which many robots are shared to carry out research
+- Part 2: a society where research is automated, science that anyone can join, the search for treatments for rare diseases, and research automation as a way to put the world right
+- Related talk: [Laboratory automation and robotic crowd biology](https://www.youtube.com/watch?v=Xw69CMR2Nfw) (Funding the Commons Tokyo 2024, when he was at RIKEN)
+
+### Brandon Possin (CEO, Merito Network)
+@youtube XO7JcVdVwsY Can crypto save Japanese research? (English and Japanese subtitles)
+
+Possin, a former US diplomat, talks about the cost of delivering research funding in crypto and the barriers to advancing DeSci in Japan. [[Merito Network](https://www.merito.network/about)]
+
+### Hiro Taiyo Hamada (DeSci Tokyo)
+@youtube MGYjYOFlBqQ Why hair loss research struggles to find funding, and what DeSci can do (in Japanese)
+
+In the first episode, Hamada explains the crisis facing science in Japan and how DeSci lets citizens and patients support research directly.
+
+## DeSci Tokyo events and talks
+
+### Funding the Commons Tokyo 2024
+An international conference on new ways to fund public goods and science. Funding the Commons and DeSci Tokyo organized it together at the United Nations University on July 24–25, 2024. Hamada directed its planning and operations.
+
+@youtube wzQNzntQd_c Greetings from DeSci Tokyo, Hiro Taiyo Hamada
+@youtube hDupiDLHFC8 Funding the Commons Tokyo in four minutes (official recap)
+@youtube CjwyCt9LZvI Designing for Plurality, Audrey Tang, Glen Weyl and Hirokazu Nishio
+@youtube EH1flLLI3SU Greetings from a surprise guest, Yuriko Koike, Governor of Tokyo
+
+Funding the Commons also recorded interviews with speakers during the event.
+
+@youtube XHsZHKcf1KI Can public goods and capitalism coexist? Ken Suzuki (SmartNews)
+@youtube llVQ9v9wzyA Turning diversity into social growth, Glen Weyl (Plurality Institute)
+@youtube RxU_oxT5VA0 The road ahead for Ethereum, Aya Miyaguchi (Ethereum Foundation)
+
+[[Talks playlist](https://www.youtube.com/playlist?list=PLRynlpfeHuh8)] [[Event report](https://desci-tokyo.jp/en/ftc-tokyo-2024/)] [[The 894 days behind the event (Japanese)](https://note.com/hirotaiyohamada/n/nc81587ae258c)]
+
+### DeSci Tokyo Conference 2023
+Researchers, founders and DAO practitioners from Japan and abroad gathered in Tokyo on April 16, 2023 to discuss decentralized science, with a pre-event on April 15. Hamada chaired the organizing committee.
+
+@youtube gpxHT_3o6T0 What is decentralized science (DeSci)? Hiro Taiyo Hamada (opening)
+@youtube bjNgm-UrRZM DeSci for peace, prosperity and safety in science, Sarah Hamburg (University College London)
+@youtube FhIqMsnLXE4 Transformation of science and society driven by open science, Kazuhiro Hayashi (NISTEP)
+@youtube aDeq4YFh3cY Safecast: open radiation data made by citizens, Azby Brown (pre-event)
+
+[[Talks playlist](https://www.youtube.com/playlist?list=PL3Lf0SwbaXMhX8OTiBf9HYeKngHaRa0kR)] [[Full stream](https://www.youtube.com/watch?v=f3Bvg6abVyU)] [[Conference page](https://desci-tokyo.jp/en/conference-2023/)]
+
+### Media coverage and writing on DeSci
+- What is “decentralized science: DeSci”, in focus in Web3? It is emerging in Japan too [[Business Insider Japan](https://www.businessinsider.jp/post-267994)]
+- A new current in Web3, DeSci: legal frameworks needed to spread it in Japan [[The Nikkei](https://www.nikkei.com/article/DGXZQOCD206EF0Q3A420C2000000/)]
+- New Web3 businesses in pharma and sports, with organizations run by participant votes [[The Nikkei](https://www.nikkei.com/article/DGXZQOUF11CM90R10C23A1000000/)]
+- The significance of DeSci as it begins to move [[Forbes JAPAN](https://forbesjapan.com/articles/detail/64578)]
+
+Article series and papers are collected on the [DeSci & Open Science](/en/desci/) page.
+
 ## 2026
 
 ### Machine organization with knowledge management

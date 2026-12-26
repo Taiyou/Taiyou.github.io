@@ -4,7 +4,77 @@ description: 濱田太陽の登壇、インタビュー、書籍、動画、ポ�
 label: Media & Events
 heading: メディア・イベント
 lead: 登壇、インタビュー、寄稿、動画、ポッドキャストをまとめています。
+toc: true
 ---
+## DeSci Tokyo インタビューシリーズ
+
+研究の自動化、研究資金の届け方、AI時代の科学と社会について、研究者・起業家・思想家に話を伺う動画シリーズです。DeSci Tokyo が制作し、濱田が聞き手を務めています。2026年11月から YouTube で順次公開しています。[[YouTube](https://www.youtube.com/@descitokyo)] [[企画の詳細](/projects/)]
+
+### 鈴木健 博士（自然哲学者・スマートニュース創業者）
+@youtube DCXE1KDsabY 【前編】計算資源の集中が招く研究危機：巨大資本の独占と科学のこれから
+
+AIの研究に必要な計算資源が巨大資本に集まると、科学はどうなるのか。前編では、AIと言語の獲得、AGI、「自律という幻想」を手がかりに、AIの時代に人間がどう生きるかを考えます。
+
+後編は2026年12月29日に公開予定です。デジタル民主主義、SNS型詐欺広告、AIの原則の多元性を取り上げます。
+
+- 関連する講演: [なめらかな社会の実現に向けた未解決問題](https://www.youtube.com/watch?v=eHKE1rTPfPk)（Funding the Commons Tokyo 2024、英語）
+
+### 神田元紀 教授（東京科学大学）
+@youtube MFUoskoEvgc 【前編】1万台のロボットが研究を代行する時代
+@youtube FvyRls2B1Wg 【後編】AIとロボットがもたらす「科学の自動化と民主化」
+
+実験ロボット「まほろ」を使い、生命科学の実験の自動化に取り組む神田教授に、研究の現場とその先の社会について伺いました。
+
+- 前編: 研究の再現性と「悪意のない間違い」、教えることが難しい熟練者の暗黙知、iPS細胞の培養をロボットに任せる試み、多数のロボットを共有して研究を進める「ロボットクラウドバイオロジー」構想
+- 後編: 研究が自動化された社会、誰もが科学に参加できる「科学の民主化」、希少疾患の治療法探し、「研究の自動化は世直し」という考え
+- 関連する講演: [実験の自動化とロボットクラウドバイオロジー](https://www.youtube.com/watch?v=Xw69CMR2Nfw)（Funding the Commons Tokyo 2024、登壇時は理化学研究所）
+
+### Brandon Possin 氏（Merito Network CEO）
+@youtube XO7JcVdVwsY 暗号資産は日本の研究を救うか：トークンを活用して、資金を日本の優れた研究へ
+
+元米国外交官の Possin 氏に、研究資金を暗号資産で届けるときのコストと、日本で DeSci を進めるうえでの壁について伺いました。英語と日本語の字幕があります。[[Merito Network](https://www.merito.network/about)]
+
+### 濱田太陽（DeSci Tokyo）
+@youtube MGYjYOFlBqQ なぜ脱毛症の研究にはお金が集まらないのか：当事者が直接投資する「分散型科学（DeSci）」とは
+
+シリーズの初回です。日本の科学が直面している危機と、市民や当事者が研究を直接支える DeSci の仕組みを、濱田が解説します。
+
+## DeSci Tokyo のイベントと講演
+
+### Funding the Commons Tokyo 2024
+公共財と科学を支える新しい資金の仕組みを議論した国際カンファレンスです。Funding the Commons と DeSci Tokyo が連携し、2024年7月24・25日に国連大学で開催しました。濱田はディレクターとして企画・運営を統括しました。
+
+@youtube wzQNzntQd_c DeSci Tokyo からの挨拶｜濱田太陽
+@youtube hDupiDLHFC8 4分でわかる Funding the Commons Tokyo（公式の振り返り、英語）
+@youtube CjwyCt9LZvI Plurality のためのデザイン｜オードリー・タン、グレン・ワイル、西尾泰和
+@youtube EH1flLLI3SU サプライズゲストからの挨拶｜小池百合子 東京都知事
+
+会期中には、Funding the Commons による登壇者インタビューも収録されました。
+
+@youtube XHsZHKcf1KI 公共財と資本主義を、どう両立させるか｜鈴木健（スマートニュース）
+@youtube llVQ9v9wzyA 多様性の力を、社会の成長につなげる｜グレン・ワイル（Plurality Institute）
+@youtube RxU_oxT5VA0 イーサリアムのこれからの道｜宮口あや（Ethereum Foundation）
+
+[[講演の再生リスト](https://www.youtube.com/playlist?list=PLRynlpfeHuh8)] [[開催レポート](https://desci-tokyo.jp/desci-ftc-tokyo-ja/)] [[開催までの894日](https://note.com/hirotaiyohamada/n/nc81587ae258c)]
+
+### DeSci Tokyo Conference 2023
+国内外の研究者、起業家、DAOの実践者が東京に集まり、分散型科学を議論したカンファレンスです。2023年4月16日に開催しました（プレイベントは4月15日）。濱田は開催委員長を務めました。
+
+@youtube gpxHT_3o6T0 分散型科学（DeSci）とは何か｜濱田太陽（オープニング、英語）
+@youtube bjNgm-UrRZM 科学の競争を「平和構築」で考える｜Sarah Hamburg（University College London）
+@youtube FhIqMsnLXE4 オープンサイエンスが変える科学と社会｜Kazuhiro Hayashi（NISTEP）
+@youtube aDeq4YFh3cY 市民がつくる放射線のオープンデータ｜Azby Brown（Safecast、プレイベント）
+
+[[講演の再生リスト](https://www.youtube.com/playlist?list=PL3Lf0SwbaXMhX8OTiBf9HYeKngHaRa0kR)] [[全編の配信](https://www.youtube.com/watch?v=f3Bvg6abVyU)] [[カンファレンスのページ](https://desci-tokyo.jp/descitokyo2023/)]
+
+### DeSci に関する取材・寄稿
+- Web3で注目の｢分散型科学：DeSci｣って何？日本でも誕生。サイエンスに新たな潮流つくれるか [[Business Insider](https://www.businessinsider.jp/post-267994)]
+- Web3の新潮流「DeSci」 日本で普及に必要な法整備 [[日本経済新聞](https://www.nikkei.com/article/DGXZQOCD206EF0Q3A420C2000000/)]
+- Web3で製薬やスポーツ新事業、参加者投票で組織運営 [[日本経済新聞](https://www.nikkei.com/article/DGXZQOUF11CM90R10C23A1000000/)]
+- 動き始めた「DeSci(分散型サイエンス)」の意義 [[Forbes JAPAN](https://forbesjapan.com/articles/detail/64578)]
+
+連載や論文は [DeSci & Open Science](/desci/) のページにまとめています。
+
 ## 2026
 
 ### ナレッジマネジメントによる機械組織
