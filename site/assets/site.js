@@ -43,7 +43,7 @@
   const COLORS = ["201, 169, 97", "95, 179, 189", "232, 228, 218"];
   const RANGE = 170;
   const SPACE = 36;
-  const MAX_SPEED = 1;
+  const MAX_SPEED = 0.6;
 
   let width = 0;
   let height = 0;
@@ -68,7 +68,7 @@
     canvas.width = width * dpr;
     canvas.height = height * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const count = Math.max(30, Math.min(84, Math.round((width * height) / 15000)));
+    const count = Math.max(12, Math.min(30, Math.round((width * height) / 42000)));
     while (agents.length < count) agents.push(spawn());
     agents.length = count;
     agents.forEach((a) => {
@@ -127,7 +127,7 @@
 
     // メッセージの送信と受信
     sinceMessage += dt;
-    if (sinceMessage > 7 && near.length) {
+    if (sinceMessage > 40 && near.length) {
       sinceMessage = 0;
       const [i, j] = near[Math.floor(Math.random() * near.length)];
       messages.push({ from: i, to: j, t: 0, team: agents[i].team });
