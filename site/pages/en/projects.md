@@ -105,16 +105,6 @@ An interview video series produced by DeSci Tokyo. Researchers, entrepreneurs, a
 
 The [Media page](/en/media/) introduces each episode.
 
-### Topics and release dates
-- November 10, 2026: Hiro Taiyo Hamada (DeSci Tokyo) — the crisis in Japanese science, and DeSci (decentralized science) as a way for citizens to support it [[Watch](https://www.youtube.com/watch?v=MGYjYOFlBqQ)]
-- November 17, 2026: Prof. Genki Kanda (Institute of Science Tokyo), part 1 — how does science change when robots run the experiments? Reproducibility, experts’ tacit knowledge, and a robotic cloud biology center [[Watch](https://www.youtube.com/watch?v=MFUoskoEvgc)]
-- November 24, 2026: Prof. Genki Kanda, part 2 — how does society change when research is automated? Democratizing science, finding treatments for rare diseases, and research automation as social reform [[Watch](https://www.youtube.com/watch?v=FvyRls2B1Wg)]
-- December 7, 2026: Brandon Possin ([Merito Network](https://www.merito.network/about)) — the cost of sending research funds, and the barriers to DeSci in Japan [[Watch](https://www.youtube.com/watch?v=XO7JcVdVwsY)]
-- December 21, 2026: Dr. Ken Suzuki (natural philosopher), part 1 — how should humans live in the age of AI? AI and the acquisition of language, AGI, and the illusion of autonomy [[Watch](https://www.youtube.com/watch?v=DCXE1KDsabY)]
-- December 29, 2026 (scheduled): Dr. Ken Suzuki, part 2 — digital democracy, scam ads on social media, and plural principles for AI
-
-Short videos are released alongside each episode through mid-January 2027.
-
 ## Funding the Commons Tokyo (FtC Tokyo, 2024)
 
 FtC Tokyo brought together companies, organizations, and individuals working on regeneration in response to global environmental, community, and scientific challenges, to present a vision of regenerative mechanisms for public goods.
