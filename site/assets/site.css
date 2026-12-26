@@ -20,11 +20,14 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adju
 body {
   background: var(--paper);
   color: var(--text);
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-size: 16px;
   line-height: 1.85;
   overflow-x: hidden;
 }
+/* 本文は読みやすいゴシック体、大きな見出しと数字だけ明朝体 */
+h1, .section h2, .nav-logo, .hero-cjk, .hero-quote, .footer-name, .footer-note,
+.project-year, .stat-num, .talk-list li::before { font-family: var(--serif); }
 img { display: block; max-width: 100%; height: auto; }
 a { color: var(--teal); text-underline-offset: 3px; text-decoration-thickness: 1px; }
 a:hover { color: var(--gold); }
@@ -299,7 +302,7 @@ a.card:hover { color: inherit; box-shadow: 0 8px 32px rgba(0, 0, 0, .08); transf
 
 .prose { min-width: 0; overflow-wrap: anywhere; }
 .prose h2 {
-  font-size: clamp(1.4rem, 2.5vw, 1.8rem); font-weight: 400; color: var(--heading); line-height: 1.45;
+  font-size: clamp(1.3rem, 2.2vw, 1.6rem); font-weight: 600; color: var(--heading); line-height: 1.45;
   margin: 56px 0 20px; padding-bottom: 12px; border-bottom: 1px solid var(--border);
 }
 .prose > h2:first-child { margin-top: 0; }
