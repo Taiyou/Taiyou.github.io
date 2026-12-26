@@ -12,7 +12,7 @@ toc: true
 <div class="stat span-2"><p class="stat-name">Total events held</p><p class="stat-num">42</p><p class="stat-label">13 conferences, symposia, meetups and other events, plus 29 Consciousness Club Tokyo talks</p></div>
 <div class="stat span-4"><p class="stat-name">Outside organizations and projects supported</p><p class="stat-num">4</p><p class="stat-label">Nyx Foundation (supporter), the 1st Science of Science conference in Japan (sponsor), Code for Japan and DigDAO (donation to a grants experiment), and CHAIN at Hokkaido University (crowdfunding outreach)</p></div>
 <div class="stat span-6"><p class="stat-name">Partner organizations</p><p class="stat-num">14</p><p class="stat-label">Funding the Commons, Ethereum Foundation, Plurality Tokyo, Code for Japan, Fracton Ventures, QueeenB, Araya, Bio Protocol, Merito Network, PRANCE (Keio University), DeSci Labs, Scisets, AthenaDAO, bitgrit</p></div>
-<div class="stat span-3"><p class="stat-name">Crowdfunding</p><p class="stat-num">5<small>h</small> 43<small>m</small></p><p class="stat-label">to reach the DeSci Tokyo crowdfunding goal, <strong>the fastest on the platform</strong></p></div>
+<div class="stat span-3"><p class="stat-name">Crowdfunding</p><p class="stat-num">5<small>h</small> 43<small>m</small></p><p class="stat-label">to reach the <a href="https://academist-cf.com/projects/290" target="_blank" rel="noopener">DeSci Tokyo crowdfunding goal</a>, <strong>the fastest on the platform</strong></p></div>
 <div class="stat span-3"><p class="stat-name">YouTube videos</p><p class="stat-num">47+</p><p class="stat-label"><a href="https://www.youtube.com/@ConsciousnessClubTokyo" target="_blank" rel="noopener">Consciousness Club Tokyo</a> talks, 6 full episodes of the DeSci Tokyo interview series (including one scheduled release), and 34 talks and streams from DeSci Tokyo Conference 2023 and other events</p></div>
 </div>
 
@@ -23,7 +23,7 @@ toc: true
 <div class="service"><h3>Inviting speakers from Japan and abroad</h3><p>Speakers have included Audrey Tang, Glen Weyl, Aya Miyaguchi, Max Hodak (former Neuralink CEO), Tali Sharot, and Shinsuke Shimojo, leaders in technology, policy, and consciousness research.</p></div>
 <div class="service"><h3>Running research communities</h3><p>Running DeSci Tokyo since its launch in 2023. As the second lead of Consciousness Club Tokyo, ran 29 talks and grew registrations from 33 to over 2,000.</p></div>
 <div class="service"><h3>Video, podcast, and article production</h3><p>Interviewer for the DeSci Tokyo interview series (six full episodes). The podcast metascientia was acknowledged in the book <i>Science of Science</i> (Morikita Publishing) and mentioned in a survey report commissioned by Japan’s Ministry of Education.</p></div>
-<div class="service"><h3>Fundraising and outreach</h3><p>The DeSci Tokyo crowdfunding campaign reached its goal in 5 hours 43 minutes, the fastest on the platform. For CHAIN’s campaign, promoted a series of X Spaces that helped reach the 2 million yen goal within 10 days.</p></div>
+<div class="service"><h3>Fundraising and outreach</h3><p>The <a href="https://academist-cf.com/projects/290" target="_blank" rel="noopener">DeSci Tokyo crowdfunding campaign</a> reached its goal in 5 hours 43 minutes, the fastest on the platform. For CHAIN’s campaign, promoted a series of X Spaces that helped reach the 2 million yen goal within 10 days.</p></div>
 <div class="service"><h3>Books and essays</h3><p>Responsible for a section of the Japanese edition of <i>PLURALITY</i> and contributed an essay to <i>Ghost in the Shell: MESSED MESH AMBITIONS</i>, carrying the questions raised at these events into print.</p></div>
 </div>
 
@@ -77,7 +77,7 @@ DeSci Tokyo is a community hub that supports researchers and research organizati
 
 ### Crowdfunding
 - March 9–30, 2023: “A new academia with decentralized science: launching DeSci.Tokyo” (raised 2,348,999 yen against a goal of 1,000,000 yen)
-  - Reached its goal in 5 hours 43 minutes, the fastest on the platform.
+  - Reached its goal in 5 hours 43 minutes, the fastest on the platform. [[academist](https://academist-cf.com/projects/290)]
 
 ### Support
 - Support for attending the Metascience 2025 Conference (Shiro Takagi, Ryuichi Maruyama) [[X post](https://x.com/takagi_shiro/status/1954101309751312595)]

@@ -12,7 +12,7 @@ toc: true
 <div class="stat span-2"><p class="stat-name">開催イベント総数</p><p class="stat-num">42<small>回</small></p><p class="stat-label">カンファレンス・シンポジウム・ミートアップなど13件と、Consciousness Club Tokyo のトーク29回</p></div>
 <div class="stat span-4"><p class="stat-name">サポートした対外組織</p><p class="stat-num">4<small>団体・企画</small></p><p class="stat-label">Nyx Foundation（サポーター）、第1回 Science of Science（スポンサー）、Code for Japan・DigDAO（助成実験への寄付）、北海道大学 CHAIN（クラウドファンディングの広報）</p></div>
 <div class="stat span-6"><p class="stat-name">パートナー組織</p><p class="stat-num">14<small>組織</small></p><p class="stat-label">Funding the Commons、Ethereum Foundation、Plurality Tokyo、Code for Japan、Fracton Ventures、QueeenB、アラヤ、Bio Protocol、Merito Network、PRANCE（慶應義塾大学）、DeSci Labs、Scisets、AthenaDAO、bitgrit</p></div>
-<div class="stat span-3"><p class="stat-name">クラウドファンディング</p><p class="stat-num">5<small>時間</small>43<small>分</small></p><p class="stat-label"><strong>同プラットフォーム史上最速</strong>で目標を達成（DeSci Tokyo 始動プロジェクト）</p></div>
+<div class="stat span-3"><p class="stat-name">クラウドファンディング</p><p class="stat-num">5<small>時間</small>43<small>分</small></p><p class="stat-label"><strong>同プラットフォーム史上最速</strong>で目標を達成（<a href="https://academist-cf.com/projects/290" target="_blank" rel="noopener">DeSci Tokyo 始動プロジェクト</a>）</p></div>
 <div class="stat span-3"><p class="stat-name">YouTube 動画</p><p class="stat-num">47<small>本以上</small></p><p class="stat-label"><a href="https://www.youtube.com/@ConsciousnessClubTokyo" target="_blank" rel="noopener">Consciousness Club Tokyo</a> のトーク動画、DeSci Tokyo インタビューシリーズの本編6本（公開予定1本を含む）、DeSci Tokyo Conference 2023 などの講演・配信34本</p></div>
 </div>
 
@@ -23,7 +23,7 @@ toc: true
 <div class="service"><h3>国内外の登壇者の招聘</h3><p>オードリー・タン氏、グレン・ワイル氏、宮口あや氏、Max Hodak 氏（元Neuralink CEO）、Tali Sharot 氏、下條信輔氏など、テクノロジー・政策・意識研究の第一線の方々を迎えてきました。</p></div>
 <div class="service"><h3>研究コミュニティの運営</h3><p>2023年の始動から DeSci Tokyo を運営しています。Consciousness Club Tokyo では2代目代表として29回のトークを運営し、登録者を33名から2,000名超に伸ばしました。</p></div>
 <div class="service"><h3>動画・ポッドキャスト・記事の企画制作</h3><p>DeSci Tokyo インタビューシリーズ（本編6本）で聞き手を務めています。ポッドキャスト metascientia は、書籍『サイエンス・オブ・サイエンス』の謝辞や文部科学省の調査報告書で取り上げられました。</p></div>
-<div class="service"><h3>資金調達と広報</h3><p>DeSci Tokyo のクラウドファンディングは、同プラットフォーム史上最速の5時間43分で目標を達成しました。CHAIN のクラウドファンディングでは X スペース企画を広報し、10日での目標200万円達成に貢献しました。</p></div>
+<div class="service"><h3>資金調達と広報</h3><p><a href="https://academist-cf.com/projects/290" target="_blank" rel="noopener">DeSci Tokyo のクラウドファンディング</a>は、同プラットフォーム史上最速の5時間43分で目標を達成しました。CHAIN のクラウドファンディングでは X スペース企画を広報し、10日での目標200万円達成に貢献しました。</p></div>
 <div class="service"><h3>書籍・寄稿による発信</h3><p>『PLURALITY』日本語版の一節を担当し、『攻殻機動隊 MESSED MESH AMBITIONS』に寄稿しました。イベントで投げかけた問いを、書籍のかたちでも残しています。</p></div>
 </div>
 
@@ -77,7 +77,7 @@ DeSci Tokyoは、分散型システムを通じて研究者や研究組織を支
 
 ### クラウドファンディング実績
 - 2023年03月09日-03月30日(木) 『分散型科学で新しいアカデミアを - 「DeSci.Tokyo」始動プロジェクト！』(支援総額: 2,348,999円, 目標金額:1,000,000円)
-  - 同プラットフォームにて史上最速 5時間43分での目標達成
+  - 同プラットフォームにて史上最速 5時間43分での目標達成 [[academist](https://academist-cf.com/projects/290)]
 
 ### 支援実績
 - Metascience 2025 Conference参加支援 (高木志郎, 丸山隆一) [[Xポスト](https://x.com/takagi_shiro/status/1954101309751312595)]
