@@ -6,11 +6,12 @@ heading: Events and projects
 lead: I create spaces where researchers, citizens, governments, and companies think together about the future of science and society. From international conferences and speaker invitations to research communities, video and podcast production, and crowdfunding, I take projects from concept through operations and outreach. For events or video projects for researchers, please email gutenmorgen172 [at] gmail.com.
 toc: true
 ---
-<div class="stats">
-<div class="stat"><p class="stat-num">304</p><p class="stat-label">participants at Funding the Commons Tokyo (United Nations University, two days)</p></div>
-<div class="stat"><p class="stat-num">2,000+</p><p class="stat-label">registered members of Consciousness Club Tokyo (grown from 33)</p></div>
-<div class="stat"><p class="stat-num">5<small>h</small> 43<small>m</small></p><p class="stat-label">to reach the DeSci Tokyo crowdfunding goal, the fastest on the platform</p></div>
-<div class="stat"><p class="stat-num">59</p><p class="stat-label">videos in the DeSci Tokyo interview series (episodes, trailers, and shorts)</p></div>
+<div class="stats record">
+<div class="stat span-2"><p class="stat-name">Events held</p><p class="stat-num">42</p><p class="stat-label">13 conferences, symposia, meetups and other events, plus 29 Consciousness Club Tokyo talks</p></div>
+<div class="stat span-4"><p class="stat-name">Outside organizations and projects supported</p><p class="stat-num">4</p><p class="stat-label">Nyx Foundation (supporter), the 1st Science of Science conference in Japan (sponsor), Code for Japan and DigDAO (donation to a grants experiment), and CHAIN at Hokkaido University (crowdfunding outreach)</p></div>
+<div class="stat span-6"><p class="stat-name">Partner organizations</p><p class="stat-num">14</p><p class="stat-label">Funding the Commons, Ethereum Foundation, Plurality Tokyo, Code for Japan, Fracton Ventures, QueeenB, Araya, Bio Protocol, Merito Network, PRANCE (Keio University), DeSci Labs, Scisets, AthenaDAO, bitgrit</p></div>
+<div class="stat span-3"><p class="stat-name">Crowdfunding</p><p class="stat-num">¥2.35<small>million</small></p><p class="stat-label">114 people backed the launch of DeSci Tokyo. It raised 234% of its goal and reached that goal in 5 hours 43 minutes, the fastest on the platform</p></div>
+<div class="stat span-3"><p class="stat-name">YouTube videos</p><p class="stat-num">93</p><p class="stat-label">59 videos in the DeSci Tokyo interview series (including scheduled releases) and 34 talks and streams from DeSci Tokyo Conference 2023 and other events</p></div>
 </div>
 
 <h2 class="no-toc">What I can help with</h2>

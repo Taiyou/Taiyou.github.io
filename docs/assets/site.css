@@ -219,6 +219,16 @@ a.card:hover { color: inherit; box-shadow: 0 8px 32px rgba(0, 0, 0, .08); transf
 .stat-label { font-family: var(--sans); font-size: .8rem; line-height: 1.6; color: var(--muted); margin-top: 6px; }
 .prose .stat-num, .prose .stat-label { margin-bottom: 0; }
 
+/* 企画・運営ページの実績（5項目） */
+.stats.record { grid-template-columns: repeat(6, 1fr); }
+.record .span-2 { grid-column: span 2; }
+.record .span-3 { grid-column: span 3; }
+.record .span-4 { grid-column: span 4; }
+.record .span-6 { grid-column: span 6; }
+.stat-name { font-size: .92rem; font-weight: 600; color: var(--heading); line-height: 1.5; }
+.prose .stat-name { margin-bottom: 6px; }
+.record .stat-label { font-size: .86rem; line-height: 1.7; }
+
 /* 依頼できること */
 .services { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 0 0 12px; }
 .service { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 20px 24px; }
@@ -357,6 +367,8 @@ a.card:hover { color: inherit; box-shadow: 0 8px 32px rgba(0, 0, 0, .08); transf
   .bio-grid, .theme-grid, .essay-grid, .video-grid { grid-template-columns: 1fr; }
   .project-grid, .services { grid-template-columns: 1fr; }
   .stats { grid-template-columns: repeat(2, 1fr); }
+  .stats.record { grid-template-columns: 1fr; }
+  .stats.record .stat { grid-column: auto; }
   .page-grid { display: block; box-sizing: border-box; }
   .toc { position: static; max-height: none; flex-flow: row wrap; gap: 6px 14px; margin-bottom: 36px; }
   .toc a { border-left: 0; padding-left: 0; text-decoration: underline; text-underline-offset: 3px; }

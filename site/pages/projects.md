@@ -6,11 +6,12 @@ heading: 企画・運営
 lead: 科学と社会の未来を、研究者・市民・行政・企業が一緒に考える場をつくってきました。国際カンファレンスの企画と登壇者の招聘、研究コミュニティの運営、動画・ポッドキャストの企画制作、クラウドファンディングまで、構想から運営・発信までを一貫して担います。研究者向けのイベントや動画企画のご相談は gutenmorgen172 [at] gmail.com まで。
 toc: true
 ---
-<div class="stats">
-<div class="stat"><p class="stat-num">304<small>名</small></p><p class="stat-label">Funding the Commons Tokyo の参加者（国連大学、2日間）</p></div>
-<div class="stat"><p class="stat-num">2,000<small>名超</small></p><p class="stat-label">Consciousness Club Tokyo の登録者（33名から拡大）</p></div>
-<div class="stat"><p class="stat-num">5<small>時間</small>43<small>分</small></p><p class="stat-label">DeSci Tokyo クラウドファンディングの目標達成（同プラットフォーム史上最速）</p></div>
-<div class="stat"><p class="stat-num">59<small>本</small></p><p class="stat-label">DeSci Tokyo インタビューシリーズの動画（本編・予告・ショート）</p></div>
+<div class="stats record">
+<div class="stat span-2"><p class="stat-name">開催イベント</p><p class="stat-num">42<small>回</small></p><p class="stat-label">カンファレンス・シンポジウム・ミートアップなど13件と、Consciousness Club Tokyo のトーク29回</p></div>
+<div class="stat span-4"><p class="stat-name">サポートした対外組織</p><p class="stat-num">4<small>団体・企画</small></p><p class="stat-label">Nyx Foundation（サポーター）、第1回 Science of Science（スポンサー）、Code for Japan・DigDAO（助成実験への寄付）、北海道大学 CHAIN（クラウドファンディングの広報）</p></div>
+<div class="stat span-6"><p class="stat-name">パートナー組織</p><p class="stat-num">14<small>組織</small></p><p class="stat-label">Funding the Commons、Ethereum Foundation、Plurality Tokyo、Code for Japan、Fracton Ventures、QueeenB、アラヤ、Bio Protocol、Merito Network、PRANCE（慶應義塾大学）、DeSci Labs、Scisets、AthenaDAO、bitgrit</p></div>
+<div class="stat span-3"><p class="stat-name">クラウドファンディング</p><p class="stat-num">約235<small>万円</small></p><p class="stat-label">DeSci Tokyo の始動時に114名が支援。目標の234%を集め、同プラットフォーム史上最速の5時間43分で目標を達成</p></div>
+<div class="stat span-3"><p class="stat-name">YouTube 動画</p><p class="stat-num">93<small>本</small></p><p class="stat-label">DeSci Tokyo インタビューシリーズ59本（公開予定を含む）と、DeSci Tokyo Conference 2023 などの講演・配信34本</p></div>
 </div>
 
 <h2 class="no-toc">お手伝いできること</h2>
