@@ -1,9 +1,9 @@
 ---
 title: Code & Tutorials · Hiro Taiyo Hamada
-description: Analysis code, Python tools, simulations, and research resources published by Hiro Taiyo Hamada.
+description: Analysis code, experiment code, websites, and research resources published by Hiro Taiyo Hamada.
 label: Code & Tutorial
 heading: Code & tutorials
-lead: Code and data accompanying papers, analysis tools, simulations, and summaries for researchers.
+lead: Code and data accompanying papers, public websites, and summaries for researchers.
 toc: true
 ---
 ## Serotonin regulation of brain-wide response (2024)
@@ -17,39 +17,6 @@ toc: true
 With Dr. Miyahara, Dr. Niikawa, and Dr. Nishida. [[Niikawa et al., 2020](https://academic.oup.com/nc/article/2020/1/niaa018/5917596)] [[Original codes](https://github.com/Taiyou/FalseBinocularRivalryProject)]
 
 ![Demo of false binocular rivalry](code-binocular.gif)
-
-## Tools for time series and gait data (2026)
-
-Python tools for data that change over time, such as brain activity and walking.
-
-<div class="services">
-<div class="service"><h3>dmdkit</h3><p>Dynamic mode decomposition (DMD), which splits a multivariate time series into growing, decaying, and oscillating components. Forecasts are compared with simple baselines, and statistics come with significance tests.</p><p><a href="https://github.com/Taiyou/dmdkit" target="_blank" rel="noopener">Code</a></p></div>
-<div class="service"><h3>delay-embedding</h3><p>Delay embedding, which reconstructs the shape of a dynamical system from a time series. Handles multidimensional data and estimates the delay and dimension automatically.</p><p><a href="https://github.com/Taiyou/delay-embedding" target="_blank" rel="noopener">Code</a></p></div>
-<div class="service"><h3>gait-dynamics-features</h3><p>Extracts features from gait time series, including recurrence quantification analysis (RQA), stride variability, and step symmetry. The RQA is validated against PyRQA.</p><p><a href="https://github.com/Taiyou/gait-dynamics-features" target="_blank" rel="noopener">Code</a></p></div>
-<div class="service"><h3>gait-skeleton-visualization</h3><p>Turns gait marker data into 2D and 3D skeleton animations.</p><p><a href="https://github.com/Taiyou/gait-skeleton-visualization" target="_blank" rel="noopener">Code</a></p></div>
-<div class="service"><h3>gait_latent_dynamics</h3><p>Uses dimensionality reduction to study how gait relates to mental states such as anxiety and stress.</p><p><a href="https://github.com/Taiyou/gait_latent_dynamics" target="_blank" rel="noopener">Code</a></p></div>
-<div class="service"><h3>energy-landscape-analysis-demo</h3><p>A demo of energy landscape analysis, which finds stable combinations of symptoms, on simulated data for the K6 psychological distress scale.</p><p><a href="https://github.com/Taiyou/energy-landscape-analysis-demo" target="_blank" rel="noopener">Code</a></p></div>
-</div>
-
-![Example output from dmdkit. From left: eigenvalues, time course of each mode, and share of each regime over time](code-dmdkit.png)
-
-The figure shows example output from dmdkit. From left: eigenvalues, the time course of each mode, and the share of each regime over time.
-
-## Tools for language models and information (2026)
-
-<div class="services">
-<div class="service"><h3>Personality LLM Toolbox</h3><p>Estimates Big Five personality traits from open-ended text with large language models, with reliability analysis.</p><p><a href="https://github.com/Taiyou/personality-llm-toolbox" target="_blank" rel="noopener">Code</a></p></div>
-<div class="service"><h3>Epiplexity</h3><p>Estimates epiplexity, the amount of structure that an observer with limited computing power can learn from data. Implements the concept proposed by Finzi et al.</p><p><a href="https://arxiv.org/abs/2601.03220" target="_blank" rel="noopener">Paper</a> · <a href="https://github.com/Taiyou/Epiplexity" target="_blank" rel="noopener">Code</a></p></div>
-<div class="service"><h3>Mechanistic Interpretability Toolkit (in development)</h3><p>Tools for looking inside language models: activation extraction, attention analysis, linear probes, causal interventions, and sparse autoencoders.</p><p><a href="https://github.com/Taiyou/mecha-interp-toolbox-ongoing-" target="_blank" rel="noopener">Code</a></p></div>
-</div>
-
-## Simulations of science and society (2026)
-
-<div class="services">
-<div class="service"><h3>SciOps-sim</h3><p>Models research as a six-stage pipeline and simulates how optimization by AI changes its speed. A separate report revisits the assumptions using values from empirical studies.</p><p><a href="https://github.com/Taiyou/sciops-calibration-report" target="_blank" rel="noopener">Calibration report</a> · <a href="https://github.com/Taiyou/sciops-sim" target="_blank" rel="noopener">Code</a></p></div>
-<div class="service"><h3>ElectionSim</h3><p>An attempt to forecast all 465 seats in Japan’s 2026 House of Representatives election, using votes by 15 types of voter personas and analysis by several AI models.</p><p><a href="https://github.com/Taiyou/ElectionSim" target="_blank" rel="noopener">Code</a></p></div>
-<div class="service"><h3>YouTube data and the 2026 election</h3><p>Dashboards on the same election that combine YouTube, news, and polling data and compare seat forecasts from several models.</p><p><a href="https://github.com/Taiyou/youtube-election-analysis-2026" target="_blank" rel="noopener">Code</a></p></div>
-</div>
 
 ## Websites and operations tools
 
