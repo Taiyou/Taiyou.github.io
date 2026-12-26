@@ -30,7 +30,7 @@ Professor Kanda automates life science experiments with the laboratory robot Mah
 - Related talk: [Laboratory automation and robotic crowd biology](https://www.youtube.com/watch?v=Xw69CMR2Nfw) (Funding the Commons Tokyo 2024, when he was at RIKEN)
 
 ### Brandon Possin (CEO, Merito Network)
-@youtube XO7JcVdVwsY Can crypto save Japanese research? (English and Japanese subtitles)
+@youtube XO7JcVdVwsY Can crypto save Japanese research? (in English with Japanese subtitles)
 
 Possin, a former US diplomat, talks about the cost of delivering research funding in crypto and the barriers to advancing DeSci in Japan. [[Merito Network](https://www.merito.network/about)]
 

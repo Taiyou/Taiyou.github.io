@@ -32,7 +32,7 @@ AIの研究に必要な計算資源が巨大資本に集まると、科学はど
 ### Brandon Possin 氏（Merito Network CEO）
 @youtube XO7JcVdVwsY 暗号資産は日本の研究を救うか：トークンを活用して、資金を日本の優れた研究へ
 
-元米国外交官の Possin 氏に、研究資金を暗号資産で届けるときのコストと、日本で DeSci を進めるうえでの壁について伺いました。英語と日本語の字幕があります。[[Merito Network](https://www.merito.network/about)]
+元米国外交官の Possin 氏に、研究資金を暗号資産で届けるときのコストと、日本で DeSci を進めるうえでの壁について伺いました。英語での対話に日本語字幕が付いています。[[Merito Network](https://www.merito.network/about)]
 
 ### 濱田太陽（DeSci Tokyo）
 @youtube MGYjYOFlBqQ なぜ脱毛症の研究にはお金が集まらないのか：当事者が直接投資する「分散型科学（DeSci）」とは

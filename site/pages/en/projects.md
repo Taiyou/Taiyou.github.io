@@ -93,13 +93,22 @@ An interview video series produced by DeSci Tokyo. Researchers, entrepreneurs, a
 - Hamada is the interviewer for every episode and manages the release.
 - Production: DeSci Tokyo, bitgrit
 
-### Release schedule (full episodes)
+### Episodes available now
+@youtube DCXE1KDsabY Dr. Ken Suzuki, part 1: How concentrated computing power puts research at risk
+@youtube XO7JcVdVwsY Brandon Possin: Can crypto save Japanese research?
+@youtube FvyRls2B1Wg Prof. Genki Kanda, part 2: Automating and democratizing science with AI and robots
+@youtube MFUoskoEvgc Prof. Genki Kanda, part 1: When 10,000 robots do the research
+@youtube MGYjYOFlBqQ Hiro Taiyo Hamada: Why hair loss research struggles to find funding
+
+The [Media page](/en/media/) introduces each episode.
+
+### Topics and release dates
 - November 10, 2026: Hiro Taiyo Hamada (DeSci Tokyo) — the crisis in Japanese science, and DeSci (decentralized science) as a way for citizens to support it
 - November 17, 2026: Prof. Genki Kanda (Institute of Science Tokyo), part 1 — how does science change when robots run the experiments? Reproducibility, experts’ tacit knowledge, and a robotic cloud biology center
 - November 24, 2026: Prof. Genki Kanda, part 2 — how does society change when research is automated? Democratizing science, finding treatments for rare diseases, and research automation as social reform
 - December 7, 2026: Brandon Possin ([Merito Network](https://www.merito.network/about)) — the cost of sending research funds, and the barriers to DeSci in Japan
 - December 21, 2026: Dr. Ken Suzuki (natural philosopher), part 1 — how should humans live in the age of AI? AI and the acquisition of language, AGI, and the illusion of autonomy
-- December 29, 2026: Dr. Ken Suzuki, part 2 — digital democracy, scam ads on social media, and plural principles for AI
+- December 29, 2026 (scheduled): Dr. Ken Suzuki, part 2 — digital democracy, scam ads on social media, and plural principles for AI
 
 Short videos are released alongside each episode through mid-January 2027.
 
