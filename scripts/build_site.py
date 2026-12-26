@@ -122,7 +122,8 @@ def render_markdown(text: str, root: str, prefix: str = "sec") -> tuple[str, lis
         if not line.strip():
             i += 1
         elif line.startswith("## "):
-            anchor = f"{prefix}-{len(toc) + 1}"
+            # 番号は「## 」の見出しだけで数え、既存の #sec-N のリンクを変えない
+            anchor = f"{prefix}-{sum(a.startswith(prefix + '-') for a, _ in toc) + 1}"
             toc.append((anchor, line[3:].strip()))
             out.append(f'<h2 id="{anchor}">{inline(line[3:].strip(), root)}</h2>')
             i += 1
@@ -158,6 +159,11 @@ def render_markdown(text: str, root: str, prefix: str = "sec") -> tuple[str, lis
         elif ONLY_IMAGES.match(line):
             count = len(re.findall(r"!\[", line))
             out.append(f'<figure class="figs figs-{min(count, 3)}">{inline(line.strip(), root)}</figure>')
+            i += 1
+        elif m := re.match(r'^<h2 id="([^"]+)" class="in-toc">(.*)</h2>$', line):
+            # 固定の id を持ち、目次にも載せる見出し
+            toc.append((m[1], m[2]))
+            out.append(line)
             i += 1
         elif line.startswith("<"):
             out.append(line)

@@ -6,6 +6,8 @@ heading: Events and projects
 lead: I create spaces where researchers, citizens, governments, and companies think together about the future of science and society. From international conferences and speaker invitations to research communities, video and podcast production, and crowdfunding, I take projects from concept through operations and outreach. For events or video projects for researchers, please email gutenmorgen172 [at] gmail.com.
 toc: true
 ---
+<h2 id="record" class="in-toc">Track record</h2>
+
 <div class="stats record">
 <div class="stat span-2"><p class="stat-name">Events held</p><p class="stat-num">42</p><p class="stat-label">13 conferences, symposia, meetups and other events, plus 29 Consciousness Club Tokyo talks</p></div>
 <div class="stat span-4"><p class="stat-name">Outside organizations and projects supported</p><p class="stat-num">4</p><p class="stat-label">Nyx Foundation (supporter), the 1st Science of Science conference in Japan (sponsor), Code for Japan and DigDAO (donation to a grants experiment), and CHAIN at Hokkaido University (crowdfunding outreach)</p></div>

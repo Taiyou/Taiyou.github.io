@@ -6,6 +6,8 @@ heading: 企画・運営
 lead: 科学と社会の未来を、研究者・市民・行政・企業が一緒に考える場をつくってきました。国際カンファレンスの企画と登壇者の招聘、研究コミュニティの運営、動画・ポッドキャストの企画制作、クラウドファンディングまで、構想から運営・発信までを一貫して担います。研究者向けのイベントや動画企画のご相談は gutenmorgen172 [at] gmail.com まで。
 toc: true
 ---
+<h2 id="record" class="in-toc">実績</h2>
+
 <div class="stats record">
 <div class="stat span-2"><p class="stat-name">開催イベント</p><p class="stat-num">42<small>回</small></p><p class="stat-label">カンファレンス・シンポジウム・ミートアップなど13件と、Consciousness Club Tokyo のトーク29回</p></div>
 <div class="stat span-4"><p class="stat-name">サポートした対外組織</p><p class="stat-num">4<small>団体・企画</small></p><p class="stat-label">Nyx Foundation（サポーター）、第1回 Science of Science（スポンサー）、Code for Japan・DigDAO（助成実験への寄付）、北海道大学 CHAIN（クラウドファンディングの広報）</p></div>
