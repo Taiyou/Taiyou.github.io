@@ -77,6 +77,9 @@ Article series and papers are collected on the [DeSci & Open Science](/en/desci/
 
 ## 2026
 
+### December 5: APA seminar on the future of photographers alongside generative AI
+Hamada spoke at a seminar organized by the Japan Advertising Photographers’ Association (APA) at the Nakano campus of Tokyo Polytechnic University. He gave a talk in the session “How people live in the age of AI” and joined the panel discussion “The future of advertising photographers”. [[Website](https://apa.or.jp/articles/detail/seminar20261205/)] [[Press release](https://prtimes.jp/main/html/rd/p/000000313.000053200.html)]
+
 ### Machine organization with knowledge management
 [[Website](https://www.jstage.jst.go.jp/article/oubutsu/95/8/95_449/_article/-char/ja)]
 
