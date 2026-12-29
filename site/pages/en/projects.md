@@ -12,7 +12,7 @@ toc: true
 <div class="stat span-2"><p class="stat-name">Total events held</p><p class="stat-num">42</p><p class="stat-label">13 conferences, symposia, meetups and other events, plus 29 Consciousness Club Tokyo talks</p></div>
 <div class="stat span-4"><p class="stat-name">Outside organizations and projects supported</p><p class="stat-num">4</p><p class="stat-label">Nyx Foundation (supporter), the 1st Science of Science conference in Japan (sponsor), Code for Japan and DigDAO (donation to a grants experiment), and CHAIN at Hokkaido University (crowdfunding outreach)</p></div>
 <div class="stat span-3"><p class="stat-name">Crowdfunding</p><p class="stat-num">5<small>h</small> 43<small>m</small></p><p class="stat-label">to reach the <a href="https://academist-cf.com/projects/290" target="_blank" rel="noopener">DeSci Tokyo crowdfunding goal</a>, <strong>the fastest on the platform</strong></p></div>
-<div class="stat span-3"><p class="stat-name">YouTube videos</p><p class="stat-num">47+</p><p class="stat-label"><a href="https://www.youtube.com/@ConsciousnessClubTokyo" target="_blank" rel="noopener">Consciousness Club Tokyo</a> talks, 6 full episodes of the DeSci Tokyo interview series (including one scheduled release), and 34 talks and streams from DeSci Tokyo Conference 2023 and other events</p></div>
+<div class="stat span-3"><p class="stat-name">YouTube videos</p><p class="stat-num">47+</p><p class="stat-label"><a href="https://www.youtube.com/@ConsciousnessClubTokyo" target="_blank" rel="noopener">Consciousness Club Tokyo</a> talks, 6 full episodes of the DeSci Tokyo interview series, and 34 talks and streams from DeSci Tokyo Conference 2023 and other events</p></div>
 </div>
 
 <h2 class="no-toc">What I can help with</h2>
@@ -30,7 +30,7 @@ toc: true
 
 - DeSci Tokyo interview series (2026-11 ~ 2027-01) [[YouTube](https://www.youtube.com/@descitokyo)]
   - A video series with Prof. Genki Kanda (Institute of Science Tokyo), Brandon Possin ([Merito Network](https://www.merito.network/about)), and Dr. Ken Suzuki (natural philosopher). Six full episodes and 53 trailers and short videos.
-  - Watch: [[Hiro Taiyo Hamada](https://www.youtube.com/watch?v=MGYjYOFlBqQ)] [[Genki Kanda, part 1](https://www.youtube.com/watch?v=MFUoskoEvgc)] [[Genki Kanda, part 2](https://www.youtube.com/watch?v=FvyRls2B1Wg)] [[Brandon Possin](https://www.youtube.com/watch?v=XO7JcVdVwsY)] [[Ken Suzuki, part 1](https://www.youtube.com/watch?v=DCXE1KDsabY)]
+  - Watch: [[Hiro Taiyo Hamada](https://www.youtube.com/watch?v=MGYjYOFlBqQ)] [[Genki Kanda, part 1](https://www.youtube.com/watch?v=MFUoskoEvgc)] [[Genki Kanda, part 2](https://www.youtube.com/watch?v=FvyRls2B1Wg)] [[Brandon Possin](https://www.youtube.com/watch?v=XO7JcVdVwsY)] [[Ken Suzuki, part 1](https://www.youtube.com/watch?v=DCXE1KDsabY)] [[Ken Suzuki, part 2](https://www.youtube.com/watch?v=yzn9kLZ64us)]
   - Hamada is the interviewer for the series and manages its release.
 - PRANCE International Symposium “Reverse Alignment: Can a Plural Society Accept AI?” (2026) [[Keio University event page](https://www.keio.ac.jp/ja/org/kgri/event/20260918-01/)]
   - With E. Glen Weyl as special speaker and a video message from Audrey Tang.
@@ -97,6 +97,7 @@ An interview video series produced by DeSci Tokyo. Researchers, entrepreneurs, a
 - Production: DeSci Tokyo, bitgrit
 
 ### Episodes available now
+@youtube yzn9kLZ64us Dr. Ken Suzuki, part 2: Can science survive the age of AI?
 @youtube DCXE1KDsabY Dr. Ken Suzuki, part 1: How concentrated computing power puts research at risk
 @youtube XO7JcVdVwsY Brandon Possin: Can crypto save Japanese research?
 @youtube FvyRls2B1Wg Prof. Genki Kanda, part 2: Automating and democratizing science with AI and robots

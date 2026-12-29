@@ -12,7 +12,7 @@ toc: true
 <div class="stat span-2"><p class="stat-name">開催イベント総数</p><p class="stat-num">42<small>回</small></p><p class="stat-label">カンファレンス・シンポジウム・ミートアップなど13件と、Consciousness Club Tokyo のトーク29回</p></div>
 <div class="stat span-4"><p class="stat-name">サポートした対外組織</p><p class="stat-num">4<small>団体・企画</small></p><p class="stat-label">Nyx Foundation（サポーター）、第1回 Science of Science（スポンサー）、Code for Japan・DigDAO（助成実験への寄付）、北海道大学 CHAIN（クラウドファンディングの広報）</p></div>
 <div class="stat span-3"><p class="stat-name">クラウドファンディング</p><p class="stat-num">5<small>時間</small>43<small>分</small></p><p class="stat-label"><strong>同プラットフォーム史上最速</strong>で目標を達成（<a href="https://academist-cf.com/projects/290" target="_blank" rel="noopener">DeSci Tokyo 始動プロジェクト</a>）</p></div>
-<div class="stat span-3"><p class="stat-name">YouTube 動画</p><p class="stat-num">47<small>本以上</small></p><p class="stat-label"><a href="https://www.youtube.com/@ConsciousnessClubTokyo" target="_blank" rel="noopener">Consciousness Club Tokyo</a> のトーク動画、DeSci Tokyo インタビューシリーズの本編6本（公開予定1本を含む）、DeSci Tokyo Conference 2023 などの講演・配信34本</p></div>
+<div class="stat span-3"><p class="stat-name">YouTube 動画</p><p class="stat-num">47<small>本以上</small></p><p class="stat-label"><a href="https://www.youtube.com/@ConsciousnessClubTokyo" target="_blank" rel="noopener">Consciousness Club Tokyo</a> のトーク動画、DeSci Tokyo インタビューシリーズの本編6本、DeSci Tokyo Conference 2023 などの講演・配信34本</p></div>
 </div>
 
 <h2 class="no-toc">お手伝いできること</h2>
@@ -30,7 +30,7 @@ toc: true
 
 - DeSci Tokyo インタビューシリーズ (2026-11 ~ 2027-01) [[YouTube](https://www.youtube.com/@descitokyo)]
   - 神田元紀 教授（東京科学大学）、Brandon Possin 氏（[Merito Network](https://www.merito.network/about)）、鈴木健 博士（自然哲学者）に話を伺う動画シリーズ。本編6本、予告・ショート動画53本を順次公開。
-  - 動画: [[濱田太陽](https://www.youtube.com/watch?v=MGYjYOFlBqQ)] [[神田元紀 教授 前編](https://www.youtube.com/watch?v=MFUoskoEvgc)] [[神田元紀 教授 後編](https://www.youtube.com/watch?v=FvyRls2B1Wg)] [[Brandon Possin 氏](https://www.youtube.com/watch?v=XO7JcVdVwsY)] [[鈴木健 博士 前編](https://www.youtube.com/watch?v=DCXE1KDsabY)]
+  - 動画: [[濱田太陽](https://www.youtube.com/watch?v=MGYjYOFlBqQ)] [[神田元紀 教授 前編](https://www.youtube.com/watch?v=MFUoskoEvgc)] [[神田元紀 教授 後編](https://www.youtube.com/watch?v=FvyRls2B1Wg)] [[Brandon Possin 氏](https://www.youtube.com/watch?v=XO7JcVdVwsY)] [[鈴木健 博士 前編](https://www.youtube.com/watch?v=DCXE1KDsabY)] [[鈴木健 博士 後編](https://www.youtube.com/watch?v=yzn9kLZ64us)]
   - 濱田は、インタビュアー（聞き手）を務め、公開の運営を担当しています。
 - PRANCE国際シンポジウム「リバースアラインメント：多元的社会はAIを受容できるか」 (2026) [[慶應義塾 イベントページ](https://www.keio.ac.jp/ja/org/kgri/event/20260918-01/)]
   - 特別講演者に E. グレン・ワイル氏を迎え、オードリー・タン氏からのビデオメッセージも寄せられました。
@@ -97,6 +97,7 @@ DeSci Tokyo が制作するインタビュー動画シリーズです。研究�
 - 制作: DeSci Tokyo、bitgrit
 
 ### 公開中の本編
+@youtube yzn9kLZ64us 鈴木健 博士【後編】科学はAI時代に生き残れるか
 @youtube DCXE1KDsabY 鈴木健 博士【前編】計算資源の集中が招く研究危機
 @youtube XO7JcVdVwsY Brandon Possin 氏：暗号資産は日本の研究を救うか
 @youtube FvyRls2B1Wg 神田元紀 教授【後編】AIとロボットがもたらす「科学の自動化と民主化」

@@ -11,11 +11,12 @@ toc: true
 A video series on research automation, how research funding reaches scientists, and science and society in the age of AI. DeSci Tokyo produces the series and Hamada is the interviewer. Episodes have been released on YouTube since November 2026, mostly in Japanese. [[YouTube](https://www.youtube.com/@descitokyo)] [[About the project](/en/projects/)]
 
 ### Ken Suzuki, Ph.D. (natural philosopher, founder of SmartNews)
+@youtube yzn9kLZ64us Part 2: Can science survive the age of AI? (in Japanese)
 @youtube DCXE1KDsabY Part 1: How concentrated computing power puts research at risk (in Japanese)
 
 What happens to science when the computing power needed for AI research gathers in the hands of big capital? Part 1 considers how people should live in the age of AI, through language acquisition in AI, AGI, and “the illusion of autonomy”.
 
-Part 2 is scheduled for December 29, 2026. It covers digital democracy, scam ads on social media, and plurality in AI principles.
+Part 2 covers digital democracy, scam ads on social media, and plurality in AI principles.
 
 - Related talk: [Open problems toward a smooth society](https://www.youtube.com/watch?v=eHKE1rTPfPk) (Funding the Commons Tokyo 2024, in English)
 
