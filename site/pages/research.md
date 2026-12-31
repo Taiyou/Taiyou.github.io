@@ -17,8 +17,6 @@ lead: 脳を調べてきた道具で、AIの内側を読みます。セロトニ
 @movie https://taiyou.github.io/OptofMRI_5HT/videos/BOLD_awake_vs_anesthesia bL9BfIBf93c 冠状断｜覚醒時と麻酔時
 @movie https://taiyou.github.io/OptofMRI_5HT/videos/BOLD_first_vs_later VI2wY7ZLvik 冠状断｜覚醒時の初回刺激と2〜5回目
 
-各動画は4倍速で、再生5秒後に刺激が始まり、10秒後に終了します。3D動画では、同じ8匹のマウスの覚醒時（左）と麻酔時（右）を比較できます。白い輪が刺激部位のDRNです。色は領域ごとの平均信号変化を示し、統計的な有意差による閾値は設けていません。
-
 ### 論文の主な結果
 
 - 覚醒時の正のBOLD応答は別のセッションでも再現されました。
