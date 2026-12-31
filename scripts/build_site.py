@@ -145,13 +145,20 @@ def render_markdown(text: str, root: str, prefix: str = "sec") -> tuple[str, lis
                 _, stem, vid, title = lines[i].split(" ", 3)
                 stem, vid, title = map(html.escape, (stem, vid, title))
                 movies.append(
-                    f'<figure><video width="1920" height="1080" controls playsinline preload="none" aria-label="{title}" '
+                    f'<figure style="min-width:0;width:100%;max-width:380px;margin:0 auto">'
+                    f'<video style="display:block;width:100%;max-width:380px;height:auto;aspect-ratio:16/9" '
+                    f'controls playsinline preload="none" aria-label="{title}" '
                     f'poster="{stem}.jpg" src="{stem}.mp4"></video>'
-                    f'<figcaption>{title} · <a href="https://www.youtube.com/watch?v={vid}" '
+                    f'<figcaption class="video-title">{title} · <a href="https://www.youtube.com/watch?v={vid}" '
                     f'target="_blank" rel="noopener">YouTube</a></figcaption></figure>'
                 )
                 i += 1
-            out.append(f'<div class="movie-grid">{"".join(movies)}</div>')
+            # Keep sizing with the player even if the previous site stylesheet is cached.
+            out.append(
+                '<div class="movie-gallery" style="display:grid;gap:16px;margin:18px 0;'
+                'grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))">'
+                f'{"".join(movies)}</div>'
+            )
         elif line.startswith("@youtube "):
             cards = []
             while i < len(lines) and lines[i].startswith("@youtube "):
