@@ -7,19 +7,25 @@ lead: 脳を調べてきた道具で、AIの内側を読みます。セロトニ
 ---
 ## セロトニンによる全脳活動の制御 [Hamada et al., Nat Commun, 2024]
 
-![session 1 (awake) の全脳活動マップ](serotonin-1.png)
-![セロトニン神経刺激の実験結果](serotonin-2.png)
+マウスの背側縫線核（DRN）にあるセロトニン神経を光で刺激すると、脳のどこが応答するのでしょうか。11.7 Tの機能的MRIで調べると、覚醒時には報酬系を含む広い範囲でBOLD信号が上昇し、イソフルラン麻酔下では低下しました。
 
-オプトジェネティクスを利用して覚醒下のマウスの背側縫線核内のセロトニン神経細胞を刺激し、11.7TのMRIで全脳活動を計測。実験結果により、以下のことが明らかになった。
+[プロジェクトページで動画と作成方法を見る](https://taiyou.github.io/OptofMRI_5HT/)　[[SfN 2023 スライド・ポスター](https://taiyou.github.io/OptofMRI_5HT/#sfn)] [[解析コード](https://github.com/Taiyou/OptofMRI_5HT)] [[MRIデータ](https://openneuro.org/datasets/ds005077)]
 
-- 報酬系を含む全脳から正のBOLD(血中酸素濃度依存型の)信号賦活を確認 (別セッションで賦活を再現)
-- 先行研究と同じ麻酔下での負のBOLD賦活を確認したが、覚醒下では正の賦活が変わらないことを確認。
-- BOLDの賦活は、セロトニン神経投射の強度と相関を示した。
-- セロトニン受容体のmRNAマップと神経投射を利用して、BOLDの賦活にフィットさせたところ、抑制系の5-HT1系受容体は負の重みを、興奮系の5-HT2系受容体は正の重みを示した。さらに、麻酔下と覚醒下ではこれらの重みの関係が変化する可能性が示唆された。
+### 刺激前後のBOLD信号を動画で比較する
 
-これらの結果をもとに、セロトニン系が脳の制御と認知課題に与える影響について明らかにしていく予定です。
+@movie https://taiyou.github.io/OptofMRI_5HT/videos/BOLD_mouse_3D FKQU_9r5qaU 3Dマウス脳｜覚醒時と麻酔時
+@movie https://taiyou.github.io/OptofMRI_5HT/videos/BOLD_awake_vs_anesthesia bL9BfIBf93c 冠状断｜覚醒時と麻酔時
+@movie https://taiyou.github.io/OptofMRI_5HT/videos/BOLD_first_vs_later VI2wY7ZLvik 冠状断｜覚醒時の初回刺激と2〜5回目
 
-Hamada H.T.*, Abe Y., Takata N., Taira M, Tanaka F.K. and Doya K*. (2024) Optogenetic activation of dorsal raphe serotonin neurons induces brain-wide activation. Nat Commun 15, 4152. [https://doi.org/10.1038/s41467-024-48489-6](https://doi.org/10.1038/s41467-024-48489-6) [[Preprint](https://doi.org/10.1101/2022.08.07.503074)] [[Tweets](https://twitter.com/HiroTHamadaJP/status/1556945435855446018)] [[Dataset](https://openneuro.org/datasets/ds005077)] [[Codes](https://github.com/Taiyou/OptofMRI_5HT)]
+各動画は4倍速で、再生5秒後に刺激が始まり、10秒後に終了します。3D動画では、同じ8匹のマウスの覚醒時（左）と麻酔時（右）を比較できます。白い輪が刺激部位のDRNです。色は領域ごとの平均信号変化を示し、統計的な有意差による閾値は設けていません。
+
+### 論文の主な結果
+
+- 覚醒時の正のBOLD応答は別のセッションでも再現されました。
+- 領域ごとの応答の大きさは、DRNからのセロトニン神経の投射密度と相関しました。
+- 投射密度と受容体のmRNA発現分布から応答を推定したモデルでは、5-HT1系の受容体に負の重み、5-HT2系に正の重みがつきました。覚醒時と麻酔時で、これらの重みが変わる可能性も示されました。
+
+Hamada H.T.*, Abe Y., Takata N., Taira M., Tanaka K.F. and Doya K*. (2024) Optogenetic activation of dorsal raphe serotonin neurons induces brain-wide activation. Nat Commun 15, 4152. [https://doi.org/10.1038/s41467-024-48489-6](https://doi.org/10.1038/s41467-024-48489-6) [[Preprint](https://doi.org/10.1101/2022.08.07.503074)] [[Tweets](https://twitter.com/HiroTHamadaJP/status/1556945435855446018)] [[Dataset](https://openneuro.org/datasets/ds005077)] [[Codes](https://github.com/Taiyou/OptofMRI_5HT)]
 
 ### 関連研究
 - Hata, J., ...., Hamada, H.T. et al., (2023) Multi-modal brain magnetic resonance imaging database covering marmosets with a wide age range. Scientific Data 10, 221. [https://doi.org/10.1101/2022.09.21.508952](https://doi.org/10.1101/2022.09.21.508952)

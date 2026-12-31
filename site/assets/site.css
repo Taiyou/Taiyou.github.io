@@ -244,6 +244,13 @@ a.card:hover { color: inherit; box-shadow: 0 8px 32px rgba(0, 0, 0, .08); transf
 .film .section-more { color: var(--gold-light); }
 .film .video-title { color: rgba(255, 255, 255, .88); }
 
+.movie-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin: 20px 0; }
+.movie-grid figure { margin: 0; }
+.movie-grid figure:first-child { grid-column: 1 / -1; }
+.movie-grid video { display: block; width: 100%; height: auto; border-radius: 4px; background: #101b29; }
+.movie-grid figcaption { margin-top: 8px; font-size: .9rem; line-height: 1.6; }
+@media (max-width: 720px) { .movie-grid { grid-template-columns: minmax(0, 1fr); } }
+
 .video-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 20px 0 28px; }
 .video { display: block; text-decoration: none; color: inherit; }
 .video-thumb { display: block; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 3px; background: #1c2733; position: relative; }
