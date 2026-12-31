@@ -17,8 +17,6 @@ Which parts of the brain respond when we stimulate serotonin neurons in the dors
 @movie https://taiyou.github.io/OptofMRI_5HT/videos/BOLD_awake_vs_anesthesia bL9BfIBf93c Coronal slices · Awake vs. anesthetized
 @movie https://taiyou.github.io/OptofMRI_5HT/videos/BOLD_first_vs_later VI2wY7ZLvik Coronal slices · First vs. later trials in awake mice
 
-At 4× playback speed, stimulation starts 5 seconds into each movie and ends at 10 seconds. The 3D view shows the same eight mice awake (left) and under anesthesia (right). The white ring marks the DRN. Colors show mean regional signal changes without a statistical threshold.
-
 ### Findings from the paper
 
 - We replicated the positive BOLD response in a separate awake session.
