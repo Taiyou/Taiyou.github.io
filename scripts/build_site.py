@@ -139,6 +139,19 @@ def render_markdown(text: str, root: str, prefix: str = "sec") -> tuple[str, lis
                 f'<div class="entry"><h3>{inline(line[4:].strip(), root)}</h3>'
                 f'<div class="entry-body">{body}</div></div>'
             )
+        elif line.startswith("@movie "):
+            movies = []
+            while i < len(lines) and lines[i].startswith("@movie "):
+                _, stem, vid, title = lines[i].split(" ", 3)
+                stem, vid, title = map(html.escape, (stem, vid, title))
+                movies.append(
+                    f'<figure><video width="1920" height="1080" controls playsinline preload="none" aria-label="{title}" '
+                    f'poster="{stem}.jpg" src="{stem}.mp4"></video>'
+                    f'<figcaption>{title} · <a href="https://www.youtube.com/watch?v={vid}" '
+                    f'target="_blank" rel="noopener">YouTube</a></figcaption></figure>'
+                )
+                i += 1
+            out.append(f'<div class="movie-grid">{"".join(movies)}</div>')
         elif line.startswith("@youtube "):
             cards = []
             while i < len(lines) and lines[i].startswith("@youtube "):

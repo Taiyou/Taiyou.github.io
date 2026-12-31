@@ -7,20 +7,25 @@ lead: I read AI from the inside with the tools used to study the brain. From how
 ---
 ## Serotonin regulation of brain-wide dynamics [Hamada et al., Nat Commun, 2024]
 
-![Brain-wide activation map, session 1 (awake)](serotonin-1.png)
-![Results of serotonin neuron stimulation](serotonin-2.png)
+Which parts of the brain respond when we stimulate serotonin neurons in the dorsal raphe nucleus (DRN)? Using 11.7 T functional MRI in mice, we observed increases in the BOLD signal across much of the awake brain, including reward circuits. Under isoflurane anesthesia, the signal decreased.
 
-We investigated the brain-wide response to optogenetic stimulation of dorsal raphe serotonin neurons in awake mice with 11.7T high-resolution MRI.
+[Project page and movie methods](https://taiyou.github.io/OptofMRI_5HT/)  [[SfN 2023 slides and poster](https://taiyou.github.io/OptofMRI_5HT/#sfn)] [[Analysis code](https://github.com/Taiyou/OptofMRI_5HT)] [[MRI data](https://openneuro.org/datasets/ds005077)]
 
-### Findings
-- We observed a brain-wide positive BOLD response, including reward-related circuits, which was replicated in another session.
-- We observed a brain-wide negative response under an anesthetized state, consistent with a previous study, while the positive response persisted in the awake state.
-- The brain-wide BOLD response showed an association with the structural density of dorsal raphe serotonin projections.
-- Using mRNA maps of 5-HT receptors and structural density, we fit them to the brain-wide response to optogenetic stimulation. The inhibitory 5-HT1 system showed negative weights while the excitatory 5-HT2 system showed positive weights. Furthermore, the weights of the receptor systems may differ between anesthetized and awake states.
+### BOLD responses over time
 
-We will study how the serotonin system contributes to brain dynamics and cognitive tasks.
+@movie https://taiyou.github.io/OptofMRI_5HT/videos/BOLD_mouse_3D FKQU_9r5qaU 3D mouse brain · Awake vs. anesthetized
+@movie https://taiyou.github.io/OptofMRI_5HT/videos/BOLD_awake_vs_anesthesia bL9BfIBf93c Coronal slices · Awake vs. anesthetized
+@movie https://taiyou.github.io/OptofMRI_5HT/videos/BOLD_first_vs_later VI2wY7ZLvik Coronal slices · First vs. later trials in awake mice
 
-Hamada H.T.*, Abe Y., Takata N., Taira M, Tanaka F.K. and Doya K*. (2024) Optogenetic activation of dorsal raphe serotonin neurons induces brain-wide activation. Nat Commun 15, 4152. [https://doi.org/10.1038/s41467-024-48489-6](https://doi.org/10.1038/s41467-024-48489-6) [[Preprint](https://doi.org/10.1101/2022.08.07.503074)] [[Tweets](https://twitter.com/HiroTHamadaJP/status/1556945435855446018)] [[Dataset](https://openneuro.org/datasets/ds005077)] [[Codes](https://github.com/Taiyou/OptofMRI_5HT)]
+At 4× playback speed, stimulation starts 5 seconds into each movie and ends at 10 seconds. The 3D view shows the same eight mice awake (left) and under anesthesia (right). The white ring marks the DRN. Colors show mean regional signal changes without a statistical threshold.
+
+### Findings from the paper
+
+- We replicated the positive BOLD response in a separate awake session.
+- Regional responses correlated with the density of serotonin projections from the DRN.
+- A model combining projection density and receptor mRNA maps assigned negative weights to 5-HT1 receptors and positive weights to 5-HT2 receptors. These weights may vary between wakefulness and anesthesia.
+
+Hamada H.T.*, Abe Y., Takata N., Taira M., Tanaka K.F. and Doya K*. (2024) Optogenetic activation of dorsal raphe serotonin neurons induces brain-wide activation. Nat Commun 15, 4152. [https://doi.org/10.1038/s41467-024-48489-6](https://doi.org/10.1038/s41467-024-48489-6) [[Preprint](https://doi.org/10.1101/2022.08.07.503074)] [[Tweets](https://twitter.com/HiroTHamadaJP/status/1556945435855446018)] [[Dataset](https://openneuro.org/datasets/ds005077)] [[Codes](https://github.com/Taiyou/OptofMRI_5HT)]
 
 ### Related research
 - Hata, J., ...., Hamada, H.T. et al., (2023) Multi-modal brain magnetic resonance imaging database covering marmosets with a wide age range. Scientific Data 10, 221. [https://doi.org/10.1101/2022.09.21.508952](https://doi.org/10.1101/2022.09.21.508952)

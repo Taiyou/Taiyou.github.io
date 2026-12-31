@@ -8,6 +8,7 @@
 - 英語版の本文は `site/pages/en/` にあり、ファイル構成は日本語版と同じ。`docs/en/` に出力される。
 - 画像は `docs/assets/img/` に置き、Markdown から `![説明](ファイル名.jpg)` で参照する。
 - YouTube は `@youtube 動画ID タイトル` の1行で並べられる。
+- ページ内で再生する動画は `@movie 拡張子なしのURL YouTube動画ID タイトル`。同じ名前の .mp4 と .jpg を使い、連続する動画の先頭を大きく表示する。
 - デザインは `site/template.html` と `site/assets/site.css`。
 - `site/` か `scripts/build_site.py` を main に push すると `.github/workflows/build-site.yml` が `docs/` を再生成してコミットする。手元で確認するときは次を実行する。
 
